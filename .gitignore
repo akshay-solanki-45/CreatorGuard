@@ -1,0 +1,28 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs, caches, and generated files
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.turbo/
+.vercel/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+prisma/generated/
+
+# Local scratch and deliverables
+work/
+outputs/
